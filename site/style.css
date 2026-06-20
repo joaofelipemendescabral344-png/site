@@ -1,0 +1,288 @@
+body{
+    background-color: rgb(27, 27, 27);
+}
+
+#logo2{
+width: 170px;
+padding:20px
+}
+
+#titulo{
+    font-family: fonte;
+    font-size: 90px;
+    color:aliceblue;
+    padding:20px;
+}
+
+#subtitulo{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    color:aliceblue;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+#botao1{
+    
+        background-color: #14C8F2;
+        color: aliceblue;
+        border-radius: 6px;
+        font-family:sans-serif;
+        width: 190px;
+        height: 60px;
+        cursor:pointer;
+        transition: background-color 0.5s ease;
+        font-weight: 700;
+        font-size: 24px;
+
+
+
+    position: relative;
+    overflow: hidden;
+    
+    background: #14C8F2;
+    color: white;
+    border: none;
+    padding: 6px 6px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+#botao1:hover{
+    background-color:#14c9f2cc;
+    transform:translateY(-3px);
+    transition: transform 0.7s ease;
+    box-shadow: 0 8px 20px #14c9f286;
+}
+
+#botao1::before{
+      content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 50px;
+    height: 100%;
+
+    background: rgba(255, 255, 255, 0.4);
+    transform: skewX(-25deg);
+
+    transition: left 0.9s ease;
+}
+
+
+#botao1:hover::before{
+    left: 120%;
+}
+
+
+
+#botao2{
+    background-color: rgb(31, 179, 238);
+    color:aliceblue;
+    border-radius: 6px;
+    font-family: sans-serif;
+    width: 190px;
+    height: 60px;
+    cursor:pointer;
+    transition: background-color 0.5s ease;
+    font-weight: 700;
+    font-size: 20px;
+
+
+    position: relative;
+    overflow: hidden;
+    
+    background:#0C6DFF;
+    color: white;
+    border: none;
+    padding: 6px 6px;
+    border-radius: 8px;
+    cursor: pointer;
+ 
+    margin-left: 20px;
+}
+
+#botao2:hover{
+    background-color:#0c6dffd2;
+    transform:translateY(-3px);
+    transition: transform 0.7s ease;
+    box-shadow: 0 8px 20px #0c6dffd2;
+}
+
+#botao2::before{
+     content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 50px;
+    height: 100%;
+
+    background: rgba(255, 255, 255, 0.4);
+    transform: skewX(-25deg);
+
+    transition: left 0.9s ease;
+}
+
+
+#botao2:hover::before{
+    left: 120%;
+}
+
+
+
+
+.video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: -1;
+
+    filter: blur(10px);
+    filter:brightness(60%)
+}
+
+#conteudo{
+     position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    margin-top: 200px;
+}
+
+@font-face {
+    font-family: 'fonte';
+    src: url(rajdhani/Rajdhani-SemiBold.ttf);
+}
+
+
+
+
+@font-face {
+  font-family:"fonterodape";
+  src:url(JetBrainsMono-2.304/fonts/ttf/JetBrainsMono-Medium.ttf);
+}
+
+@font-face{
+    font-family: "fontesubtitulo";
+    src:url(ibm-plex-sans/IBMPlexSans-SemiBold.ttf)
+}
+
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  background: #0C6DFF;
+  color: white;
+  padding: 15px;
+
+  font-family: fonterodape;
+    padding-left: 50px;
+
+
+
+
+     background: linear-gradient(
+    to top,
+    #020c1b 0%,
+    #08306b 50%,
+    transparent 100%
+  );
+
+  color: white;
+}
+
+
+#instaLogo{
+    width: 50px;
+}
+
+#localizacao{
+    font-family: fonte;
+    color:aliceblue;
+}
+
+#num{
+    font-family: fonte;
+    color:aliceblue;
+}
+
+#instagram{
+    color:aliceblue;
+    text-decoration: none;
+    font-size:20px
+}
+
+#instagram2, #localizacao3, #telefone2{
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+#localizacao2{
+    width: 25px;
+    display: flex;
+    align-items: center;
+}
+
+
+
+#telefone{
+    width: 35px;
+    display: flex;
+    align-items: center;
+}
+
+#subtitulo{
+    font-family: fontesubtitulo;
+}
+
+#botoes{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+
+#localizacao4{
+    color:aliceblue;
+    text-decoration: none;
+    font-size:20px
+}
+
+#localizacao5{
+    color:aliceblue;
+    text-decoration: none;
+    font-size:20px
+}
+
+
+#pessoapng{
+    width: 1100px;
+    height: 800px;
+   
+    position: absolute;
+    right: 100px;   
+    top: 60%;
+    transform: translateY(-50%);
+}
